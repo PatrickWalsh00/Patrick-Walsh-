@@ -11,6 +11,7 @@ Key Performance Drivers: Targets, yards per target, and touchdowns were signific
 
 What I Learned:
 This project strengthened my understanding of correlation analysis, hypothesis testing, logistic regression, and multiple linear regression. I learned how to interpret statistical results, evaluate relationships between variables, and use data to support conclusions. Most importantly, our findings suggested that receiving success is influenced more by a player's involvement in the offense than by their position alone.
+
 Tools Used: JMP (Statistical Analysis Software) and Microsoft PowerPoint.
 
 2. R Programming: Web Scraping with the rvest Package
@@ -26,6 +27,7 @@ Data Collection Limitations: Learned how website layout changes, JavaScript cont
 
 What I Learned:
 This project strengthened my understanding of R programming, web scraping, and data collection techniques. I learned how to extract unstructured website information and transform it into organized datasets for analysis. Additionally, I gained experience working with R packages, interpreting extracted data, and understanding the importance of accurate and responsible data collection.
+
 Tools Used: R, RStudio, and Microsoft PowerPoint.
 
 3. Tableau Public: Data Visualization & Dashboard Portfolio
@@ -39,6 +41,7 @@ Dashboard Development: Incorporated filters, tooltips, legends, and KPI summarie
 
 What I Learned:
 These projects strengthened my ability to transform datasets into meaningful visualizations and communicate complex information clearly. I gained experience designing interactive dashboards, identifying important trends, and presenting data-driven insights. I also developed a better understanding of how businesses use data visualization to support decision-making.
+
 Tools Used: Tableau Desktop and Tableau Public.
 
 4. Marketing Analytics: Social Media & Advertising Performance
@@ -54,6 +57,7 @@ Budget Optimization: Allocated an additional $10,000 across four advertising cha
 
 What I Learned:
 This project strengthened my understanding of marketing analytics, regression modeling, hypothesis testing, and data-driven budget allocation. I learned how to interpret statistical results, identify effective advertising channels, and use quantitative analysis to support marketing decisions. Most importantly, I gained experience applying analytical techniques to a realistic business scenario involving advertising strategy and sales performance.
+
 Tools Used: Microsoft Excel (Regression Analysis and Budget Allocation).
 
 
@@ -71,4 +75,5 @@ Bounded Awareness: Focusing on immediate destruction while overlooking long-term
 
 What I Learned:
 This project strengthened my ability to identify biases, critically evaluate information from multiple sources, and understand how media coverage can influence public decision-making. I also gained a better understanding of Hurricane Sandy's economic and social consequences.
+
 Tools Used: Microsoft Excel, PowerPoint, and secondary research.
