@@ -85,7 +85,7 @@ These skills can be applied across business analytics, risk management, financia
 
 ## Project Materials
 
-[Download Final Hurricane Sandy Presentation (PowerPoint)](https://github.com/PatrickWalsh00/Patrick-Walsh-/raw/refs/heads/main/Hurricane%20Sandy%20Presentation.pptx)
+[Download Final Hurricane Sandy Presentation (PowerPoint)](https://github.com/PatrickWalsh00/Patrick-Walsh-/raw/refs/heads/main/Hurricane-Sandy-Analysis/Hurricane%20Sandy%20Presentation.pptx)
 
 ---
 
