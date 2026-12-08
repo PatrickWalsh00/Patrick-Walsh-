@@ -73,7 +73,7 @@ Most importantly, this project helped me understand how data analytics can suppo
 
 ## Project Materials
 
-[Download Final Project Presentation (PowerPoint)](https://github.com/PatrickWalsh00/Patrick-Walsh-/raw/refs/heads/main/NFL%20WR%20v.%20TE%20%20-%20%20Final%20Version.pptx)
+[Download Final Project Presentation (PowerPoint)](https://github.com/PatrickWalsh00/Patrick-Walsh-/raw/refs/heads/main/NFL-Statistical-Analysis/NFL%20WR%20v.%20TE%20%20-%20%20Final%20Version.pptx)
 
 ---
 
