@@ -84,7 +84,7 @@ These skills can be applied across marketing analytics, business intelligence, f
 
 ## Project Materials
 
-[Download Final Marketing Analytics Project (Word Document)](https://github.com/PatrickWalsh00/Patrick-Walsh-/raw/refs/heads/main/Marketing%20Analytics%20with%20Social%20Media%20.docx)
+[Download Final Marketing Analytics Project (Word Document)](https://github.com/PatrickWalsh00/Patrick-Walsh-/raw/refs/heads/main/Marketing-Analytics/Marketing%20Analytics%20with%20Social%20Media%20.docx)
 
 ---
 
